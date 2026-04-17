@@ -2,19 +2,57 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Estudo jQuery</title>
+    <title>Navegação AJAX com jQuery</title>
 
     <!-- jQuery CDN -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #fff;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #38bdf8;
+            margin-right: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        #container {
+            padding: 20px;
+            min-height: 300px;
+        }
+
+        .loading {
+            opacity: 0.5;
+        }
+    </style>
 </head>
 <body>
 
-    <h2>Teste de Eventos</h2>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+    </nav>
 
-    <input type="text" name="nome_pessoa" placeholder="Digite seu nome">
-    <input type="text" placeholder="Outro input">
+    <div id="container">
+      
+    </div>
 
-    <script src="./js/func.js"></script>
-
+    <script src="functions.js"></script>
 </body>
 </html>
